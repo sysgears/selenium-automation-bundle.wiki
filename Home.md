@@ -6,3 +6,4 @@ With the tools and approaches provided by Selenium Automation Bundle, you can ca
 Links to follow:
 * [Introduction to writing tests with Selenium Automation Bundle](https://github.com/sysgears/selenium-automation-bundle/wiki/Intro-to-Writing-Tests)
 * [Detailed guide to writing tests with Selenium Automation Bundle](https://github.com/sysgears/selenium-automation-bundle/wiki/Guide-to-Writing-Tests)
+* [Reporting with Selenium Automation Bundle](https://github.com/sysgears/selenium-automation-bundle/wiki/Reporting)
