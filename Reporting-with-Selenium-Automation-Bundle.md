@@ -269,7 +269,7 @@ class GooglePage extends AbstractPage<GooglePage> {
 You can view these annotations in your report, as shown in the screenshot:
 
 <p align="center">
-<img alt="Search class test. Selenium Automation Bundle" src="./img/allure-report-with-step-annotations.jpg" />
+<img alt="Search class test. Selenium Automation Bundle" src="https://prnt.sc/kq36zs" />
 </p>
 
 > There are many more annotations provided by Allure. You can find them in the `External Libraries` directory (you can use your IDE to view this directory). You need to open the `Gradle:io.qameta.allure:allure-java-commons:2.6.0` 
