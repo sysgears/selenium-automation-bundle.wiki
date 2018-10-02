@@ -9,12 +9,13 @@
 * [Writing Tests]
 
 ### UI Testing
-    * [General Concept and Testing Flow]
-    * [UI Comparison Module]
-    * [Baseline Mode]
-    * [Hiding Elements in UI Tests]
-    * [Ignoring Elements in UI Tests]
-    * [Soft Assertions]
+
+* [General Concept and Testing Flow]
+* [UI Comparison Module]
+* [Baseline Mode]
+* [Hiding Elements in UI Tests]
+* [Ignoring Elements in UI Tests]
+* [Soft Assertions]
 
 [README]: https://github.com/sysgears/selenium-automation-bundle/blob/master/README.md
 [Introduction to Writing Tests]: https://github.com/sysgears/selenium-automation-bundle/blob/docs/docs/Introduction%20to%20Writing%20Tests.md
