@@ -1,13 +1,14 @@
-General Docs
+## General Docs
 
 * [README]
 * [Introduction to Writing Tests]
 * [Introduction to UI Testing]
 
-Fundamentals
+## Fundamentals
 
 * [Writing Tests]
-* UI Testing
+
+### UI Testing
     * [General Concept and Testing Flow]
     * [UI Comparison Module]
     * [Baseline Mode]
