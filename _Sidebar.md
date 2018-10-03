@@ -4,11 +4,15 @@
 * [Introduction to Writing Tests]
 * [Introduction to UI Testing]
 
+
+***
+
+
 ## Fundamentals
 
 * [Writing Tests]
 
-### UI Testing
+**UI Testing**
 
 * [General Concept and Testing Flow]
 * [UI Comparison Module]
