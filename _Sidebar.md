@@ -15,7 +15,7 @@
 
 **UI Testing**
 
-* [General Concept and Testing Flow]
+* [Concept and Test Flow]
 * [UI Comparison Module]
 * [Baseline Mode]
 * [Ignoring Elements in UI Tests]
@@ -23,7 +23,7 @@
 
 **Data Driven Testing**
 
-* [Introduction to Data Driven Testing]
+* [Intro to Data Driven Testing]
 * [Data Driven Testing in Action]
 * [Data Driven Testing Module]
 
