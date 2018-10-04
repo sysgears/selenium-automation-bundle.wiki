@@ -24,7 +24,7 @@
 [README]: https://github.com/sysgears/selenium-automation-bundle/blob/master/README.md
 [Introduction to Writing Tests]: https://github.com/sysgears/selenium-automation-bundle/blob/docs/docs/Introduction%20to%20Writing%20Tests.md
 [Introduction to UI Testing]: https://github.com/sysgears/selenium-automation-bundle/blob/docs/docs/Introduction%20to%20UI%20Testing.md
-[Writing Tests]: https://github.com/sysgears/selenium-automation-bundle/blob/docs/docs/advanced/Writing%20Tests.md
+[Writing Tests]: https://github.com/sysgears/selenium-automation-bundle/blob/docs/docs/fundamentals/Writing%20Tests.md
 [General Concept and Testing Flow]: https://github.com/sysgears/selenium-automation-bundle/blob/docs/docs/fundamentals/UI%20Testing/General%20Concept%20and%20Testing%20Flow.md
 [UI Comparison Module]:https://github.com/sysgears/selenium-automation-bundle/blob/docs/docs/fundamentals/UI%20Testing/UI%20Comparison%20Module.md
 [Baseline Mode]: https://github.com/sysgears/selenium-automation-bundle/blob/docs/docs/fundamentals/UI%20Testing/Baseline%20Mode.md
