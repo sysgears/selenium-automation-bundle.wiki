@@ -11,13 +11,13 @@
 ## Fundamentals
 
 * [Writing Tests]
+* [Hiding Elements in UI Tests]
 
 **UI Testing**
 
 * [General Concept and Testing Flow]
 * [UI Comparison Module]
 * [Baseline Mode]
-* [Hiding Elements in UI Tests]
 * [Ignoring Elements in UI Tests]
 * [Soft Assertions]
 
