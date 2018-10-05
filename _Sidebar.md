@@ -3,10 +3,9 @@
 * [README]
 * [Introduction to Writing Tests]
 * [Introduction to UI Testing]
-
+* [Introduction to Data Driven Testing]
 
 ***
-
 
 ## Fundamentals
 
@@ -23,7 +22,6 @@
 
 **Data Driven Testing**
 
-* [Intro to Data Driven Testing]
 * [Data Driven Testing in Action]
 * [Data Driven Testing Module]
 
