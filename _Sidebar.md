@@ -34,7 +34,7 @@
 [Detailed Guide to Testing]: https://github.com/sysgears/selenium-automation-bundle/blob/docs/docs/fundamentals/Writing%20Tests.md
 [Hiding Elements in UI Tests]: https://github.com/sysgears/selenium-automation-bundle/blob/docs/docs/fundamentals/UI%20Testing/Hiding%20Elements%20in%20UI%20Tests.md
 [Creating Commands]: https://github.com/sysgears/selenium-automation-bundle/blob/docs/docs/fundamentals/Creating%20Commands.md
-[Concept and Test Flow]: https://github.com/sysgears/selenium-automation-bundle/blob/docs/docs/fundamentals/UI%20Testing/General%20Concept%20and%20Testing%20Flow.md
+[Concept and Test Flow]: https://github.com/sysgears/selenium-automation-bundle/blob/docs/docs/fundamentals/UI%20Testing/UI%20Testing%20Concept.md
 [UI Comparison Module]:https://github.com/sysgears/selenium-automation-bundle/blob/docs/docs/fundamentals/UI%20Testing/UI%20Comparison%20Module.md
 [Baseline Mode]: https://github.com/sysgears/selenium-automation-bundle/blob/docs/docs/fundamentals/UI%20Testing/Baseline%20Mode.md
 [Ignoring Elements in UI Tests]: https://github.com/sysgears/selenium-automation-bundle/blob/docs/docs/fundamentals/UI%20Testing/Ignoring%20Elements%20in%20UI%20Tests.md
