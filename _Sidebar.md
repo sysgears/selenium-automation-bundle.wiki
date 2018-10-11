@@ -33,7 +33,7 @@
 [Introduction to UI Testing]: https://github.com/sysgears/selenium-automation-bundle/blob/docs/docs/Introduction%20to%20UI%20Testing.md
 [Commands]: https://github.com/sysgears/selenium-automation-bundle/blob/docs/docs/Commands.md
 [Detailed Guide to Testing]: https://github.com/sysgears/selenium-automation-bundle/blob/docs/docs/fundamentals/Writing%20Tests.md
-[Hiding Elements in UI Tests]: https://github.com/sysgears/selenium-automation-bundle/blob/docs/docs/fundamentals/UI%20Testing/Hiding%20Elements%20in%20UI%20Tests.md
+[Hiding Elements in UI Tests]: https://github.com/sysgears/selenium-automation-bundle/blob/docs/docs/fundamentals/Hiding%20Elements.md
 [Creating Commands]: https://github.com/sysgears/selenium-automation-bundle/blob/docs/docs/fundamentals/Creating%20Commands.md
 [Concept and Test Flow]: https://github.com/sysgears/selenium-automation-bundle/blob/docs/docs/fundamentals/UI%20Testing/UI%20Testing%20Concept.md
 [Detailed Guide on UI Testing]: https://github.com/sysgears/selenium-automation-bundle/blob/docs/docs/fundamentals/UI%20Testing/Detailed%20Guide%20on%20UI%20Testing.md
