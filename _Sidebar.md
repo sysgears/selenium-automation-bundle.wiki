@@ -14,8 +14,6 @@
 * [Hiding Elements in UI Tests]
 * [Creating Commands]
 
-<hr />
-
 **UI Testing**
 
 * [Concept and Test Flow]
