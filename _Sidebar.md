@@ -4,7 +4,6 @@
 * [Introduction to Writing Tests]
 * [Introduction to UI Testing]
 * [Introduction to Data Driven Testing]
-* [Commands]
 
 ***
 
@@ -13,6 +12,7 @@
 * [Detailed Guide to Writing Tests]
 * [Hiding Elements in UI Tests]
 * [Reporting]
+* [Commands]
 
 **UI Testing**
 
