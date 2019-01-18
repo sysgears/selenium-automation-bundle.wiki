@@ -36,7 +36,7 @@
 [detailed guide to writing tests]: https://github.com/sysgears/selenium-automation-bundle/blob/master/docs/fundamentals/Writing%20Tests.md
 [hiding elements in ui tests]: https://github.com/sysgears/selenium-automation-bundle/blob/master/docs/fundamentals/Hiding%20Elements.md
 [reporting]: https://github.com/sysgears/selenium-automation-bundle/blob/master/docs/fundamentals/Reporting.md
-[commands]: https://github.com/sysgears/selenium-automation-bundle/blob/master/docs/Commands.md
+[commands]: https://github.com/sysgears/selenium-automation-bundle/blob/master/docs/fundamentals/Commands.md
 [ui testing concept]: https://github.com/sysgears/selenium-automation-bundle/blob/master/docs/fundamentals/UI%20Testing/UI%20Testing%20Concept.md
 [detailed guide to ui testing]: https://github.com/sysgears/selenium-automation-bundle/blob/master/docs/fundamentals/UI%20Testing/Detailed%20Guide%20on%20UI%20Testing.md
 [ui comparison module]: https://github.com/sysgears/selenium-automation-bundle/blob/master/docs/fundamentals/UI%20Testing/UI%20Comparison%20Module.md
