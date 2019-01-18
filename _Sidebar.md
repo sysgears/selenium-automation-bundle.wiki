@@ -37,7 +37,7 @@
 [reporting]: https://github.com/sysgears/selenium-automation-bundle/blob/master/docs/fundamentals/Reporting.md
 [commands]: https://github.com/sysgears/selenium-automation-bundle/blob/master/docs/fundamentals/Commands.md
 [ui testing concept]: https://github.com/sysgears/selenium-automation-bundle/blob/master/docs/fundamentals/UI%20Testing/UI%20Testing%20Concept.md
-[detailed guide to ui testing]: https://github.com/sysgears/selenium-automation-bundle/blob/master/docs/fundamentals/UI%20Testing/Detailed%20Guide%20on%20UI%20Testing.md
+[detailed guide to ui testing]: https://github.com/sysgears/selenium-automation-bundle/blob/master/docs/fundamentals/UI%20Testing/Detailed%20Guide%20to%20UI%20Testing.md
 [ui comparison module]: https://github.com/sysgears/selenium-automation-bundle/blob/master/docs/fundamentals/UI%20Testing/UI%20Comparison%20Module.md
 [baseline mode]: https://github.com/sysgears/selenium-automation-bundle/blob/master/docs/fundamentals/UI%20Testing/Baseline%20Mode.md
 [ignoring elements in ui tests]: https://github.com/sysgears/selenium-automation-bundle/blob/master/docs/fundamentals/UI%20Testing/Ignoring%20Elements%20in%20UI%20Tests.md
