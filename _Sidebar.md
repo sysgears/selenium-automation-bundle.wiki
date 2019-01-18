@@ -13,7 +13,6 @@
 * [Detailed Guide to Writing Tests]
 * [Hiding Elements in UI Tests]
 * [Reporting]
-* [Commands]
 
 **UI Testing**
 
